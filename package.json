@@ -1,0 +1,51 @@
+{
+  "name": "tagyoubeat-mcp",
+  "version": "1.0.0",
+  "description": "MCP server and Agent Skill for TagYourBeat — browse 30 neural voices and 10 Studio Style Kits, brainstorm producer tag scripts, generate curated music names, and synthesize AI producer tag WAVs.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://tagyourbeat.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CreamyMagic/tagyoubeat-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CreamyMagic/tagyoubeat-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "producer-tag",
+    "dj-drops",
+    "music-production",
+    "beatmaker",
+    "audio-ai",
+    "agent-skill",
+    "tagyourbeat"
+  ],
+  "bin": {
+    "tagyoubeat-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CreamyMagic/tagyoubeat-mcp",
+  "title": "TagYourBeat",
+  "description": "AI producer tag generator, 30 neural voices, 10 Studio Style Kits, and curated music name banks for beatmakers and DJs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tagyourbeat.com/mcp",
+  "repository": {
+    "url": "https://github.com/CreamyMagic/tagyoubeat-mcp",
+    "source": "github",
+    "id": "1498856906"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/CreamyMagic/tagyoubeat-mcp/releases/download/v1.0.0/tagyoubeat-mcp.mcpb",
+      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TAGYOURBEAT_API_KEY",
+          "description": "API key from https://tagyourbeat.com/mcp (optional for public catalog; required for brainstorming, music names, and tag synthesis).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "TAGYOURBEAT_BASE_URL",
+          "description": "Optional base URL override (defaults to https://tagyourbeat.com).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "manifest_version": "0.3",
+  "name": "tagyoubeat-mcp",
+  "display_name": "TagYourBeat",
+  "version": "1.0.0",
+  "description": "AI producer tag studio, 30 neural voices, 10 Studio Style Kits, and curated music name generators for beatmakers and DJs.",
+  "author": {
+    "name": "TagYourBeat",
+    "url": "https://tagyourbeat.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CreamyMagic/tagyoubeat-mcp.git"
+  },
+  "homepage": "https://tagyourbeat.com/mcp",
+  "documentation": "https://tagyourbeat.com/mcp",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/dist/index.js"],
+      "env": {
+        "TAGYOURBEAT_API_KEY": "${user_config.api_key}",
+        "TAGYOURBEAT_BASE_URL": "${user_config.base_url}"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "TagYourBeat API Key",
+      "description": "Request an API key at https://tagyourbeat.com/mcp. Optional for browsing the voice/Style Kit catalog; required for brainstorming, name generation, and WAV synthesis.",
+      "sensitive": true,
+      "required": false
+    },
+    "base_url": {
+      "type": "string",
+      "title": "API Base URL",
+      "description": "Optional API base URL override.",
+      "default": "https://tagyourbeat.com",
+      "required": false
+    }
+  },
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
