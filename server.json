@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.CreamyMagic/tagyoubeat-mcp",
   "title": "TagYourBeat",
-  "description": "AI producer tag generator, 30 neural voices, 10 Studio Style Kits, and curated music name banks for beatmakers and DJs.",
+  "description": "AI producer tag generator, 30 neural voices, 10 Style Kits, and curated music name banks.",
   "version": "1.0.0",
   "websiteUrl": "https://tagyourbeat.com/mcp",
   "repository": {
